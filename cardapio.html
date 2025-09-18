@@ -1,0 +1,354 @@
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>restaurante</title>
+    
+<style>
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box ;
+    
+}
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #c7c7c7;
+    padding: 1rem 0;
+    color: #222;
+}
+
+a{
+    text-decoration: none;
+    color: #c4c4c4;
+    
+}
+ul{
+    list-style: none;
+}
+
+.carta{
+    width: 100%;
+    max-width: 900px;
+    background-color:#fff;
+    margin: 0 auto;
+    height: 100vh;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.cabecalho{
+    margin: 0 3rem;
+    padding-top: 2rem;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid#ccc;
+}
+.cabecalho-h1{
+    font-size: 2.1rem;
+    margin-bottom: 1rem;
+
+}
+/* menu lateral */
+.menu-lateral{
+    display: inline-block;
+    width: 25%;
+    vertical-align: top;
+    padding-left: 3rem;
+    font-size: 1rem;
+}
+
+.menu-lateral ul li{
+    margin-bottom: 1.5rem;
+}
+ .menu-lateral ul li a{
+    display: inline-block;
+ }
+ /* efeito de sublinha ao passar o mouse */
+ .menu-lateral ul li a ::after{
+    content:"" ;
+    width: 0%;
+    display: block;
+    height: 2px;
+    background-color: #ccc;
+    transition: width 0.3 ease;
+ }
+
+ .menu-lateral ul li a:hover{
+    color: #222;
+    font-weight: bold;
+ }
+ .menu-lateral ul li a:hover ::after{
+    background-color: #222;
+    width: 100%;
+
+ }
+/* conteudo principal */
+.conteudo-principal{
+    display: inline-block;
+    width: 70%;
+    height: 65vh;
+    vertical-align: top;
+    padding-right: 3rem;
+    border-left:2px solid #ccc ;
+    overflow-y: auto;
+    margin-bottom: 2rem;
+}
+.conteudo-principal img{
+    max-width:220px ;
+    margin-left: 15px;
+    float: right;
+    box-shadow: 0 0 5px rgba(0, 0, 0.3);
+
+}
+
+.conteudo-principal h3{
+    font-size: 1.5rem;
+    padding: 0 0 1rem 1rem;
+}
+
+.conteudo-principal .item{
+    padding: 1rem 2rem;
+    text-align: justify;
+}
+
+
+.rodape{
+    background-color: #d3d3c3;
+    height: 15%;
+    padding: 0.1rem 3rem;
+}
+.rodape img{
+    display: block;
+    margin: 1remauto;
+    max-width: 180px;
+    float: left;
+}
+.rodape ul{
+    margin: auto;
+    float:right ;
+}
+.rodape ul li{
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 0 0 8px  #000000;
+    cursor: pointer;
+    margin-bottom: 0.3rem;
+}
+</style>
+</head>
+
+<body>
+    
+     <div class="carta">
+
+    
+    <header class="cabecalho">
+        <h1>Nuestro Restró</h1>
+        <h2>Carta</h2>
+    </header>
+    
+    <aside class="menu-lateral">
+     <div>
+       <nav>
+         <ul>
+                <li><a href="#entradas">entradas</a></li>
+                <li><a href="#pratos-principais">Pratos Principais</a></li>
+                <li><a href="#sobremesas">Sobremesas</a></li>
+                <li><a href="#bebidas">Bebidas</a></li>
+                <li><a href="#vinhos">Vinhos</a></li>
+         </ul>
+       </nav>
+     </div>
+    </aside>
+    
+    <main class="conteudo-principal">
+        <section id="entradas" class="section">
+            <h3>Entradas</h3>
+
+            <img src="./imagans/foto-entradas.jpg" alt="prato de entrada">
+            <div class="item">
+               <h4>Tiras de Mussarela</h4>
+                  <p>Tiras mozzarella assados</p>
+             </div>
+             <div class="item">
+                <h4>Jalapeños recheados</h4>
+                   <p>Jalapeños recheados com camarão
+                    e queijo cheddar com bacon.</p>  
+            </div>
+            <div class="item">
+                <h4>Ração Rabas</h4>
+                   <p>220 gr. de torresmos de lula
+                    frito com alioli</p>  
+            </div>
+            <div class="item">
+                <h4>Asas de frango</h4>
+                   <p>Torta de Asas de frango e frito com molho de churrasco</p>  
+            </div>
+            <div class="item">
+                <h4>Croquetes de cogumelos</h4>
+                   <p>Croquetes feitos de cogumelos dissecados.</p>  
+            </div>
+            <div class="item">
+                <h4>Camarão rei em cuzcuz</h4>
+                   <p>Camarões grelhados com nozes, tomate cereja e manjericão</p>  
+            </div>
+            <div class="item">
+                <h4>Bebês de Lula grelhado</h4>
+                   <p>Com manga e melancia grelhada</p>  
+            </div>
+            <div class="item">
+                <h4>Nachos com reescar</h4>
+                   <p>Nachos refogados com feijão preto, chouriço vermelho e molho barbecue</p>  
+            </div>
+            <div class="item">
+                <h4>Cobertura de pudim preto</h4>
+                   <p>Pão caseiro de campo, muzzarela e queijo brie.</p>  
+            </div>
+            <div class="item">
+                <h4>Cobertura de campo</h4>
+                   <p>Chouriço de sangue, batata, chutney de maçã e creme de endro</p>  
+            </div>
+            <div class="item">
+                <h4>Tampa de moela</h4>
+                   <p>Pão doce com manga, abacaxi, gengibre, pimenta e pipoca.</p>  
+            </div>
+        </section>
+        
+
+        <section id="pratos-principais" class="section">
+            <h3>Pratos Principais</h3>
+
+            <img src="./imagans/foto-postre.jpg" alt="prato de entrada">
+             <div class="item">
+               <h4>Bife Criollo</h4>
+               <p>Ribeye com patos andinos, salada de rúcula, provolone e molho crioulo</p>
+             </div>
+             <div class="item">
+                <h4>Salada Caesar</h4>
+                <p>Com camarão ou com frango
+                   Salada Caesar clássica com frango grelhado ou camarão</p>
+             </div>
+             <div class="item">
+                <h4>Salada Caesar</h4>
+                <p>Com camarão ou com frango
+                   Salada Caesar clássica com frango grelhado ou camarão</p>
+             </div>
+             <div class="item">
+                <h4>Penne Rigatte</h4>
+                <p>Com bife, creme ou molho de rosa.</p>
+             </div>
+             <div class="item">
+                <h4>Salada de camarão rei</h4>
+                <p>camarões refogados, trabalhado, cebolinha com molho de laranja, vinagre e azeite. </p>
+             </div>
+             <div class="item">
+                <h4>Ceviche (feito na época)r</h4>
+                <p>Pesca Dia Chinatown com cebola roxa, alho, pimenta, aipo, coentro, gengibre, campo de milho, batata-doce e leite de tigre.</p>
+             </div>
+             <div class="item">
+                <h4>Pesca com Chop Suey</h4>
+                <p>Dia de pesca grelhado com azeitonas, alho e alcaparras, acompanhado de vegetais chop suey.</p>
+             </div>
+             <div class="item">
+                <h4>Pesca na grelha</h4>
+                <p>Com risoto verde de espargos e beterraba assada.</p>
+             </div>
+             <div class="item">
+                <h4>Bife T-Bone</h4>
+                <p>600 g de carne com chimichurri t-osso, patins andinas e beterrabas em conserva.
+                </p>
+             </div>
+             <div class="item">
+                <h4>Pechuguitas defumados</h4>
+                <p>Peito de frango defumado, recheado com cogumelos e duxelle de cebola. Servido com arroz com mostarda e laranjas em forma de amêndoa
+                </p>
+             </div>
+             <div class="item">
+                <h4>Carré de cerdo</h4>
+                <p>Chutney com cenouras e batatas doces são de vidro com molho teriyaki.</p>
+             </div>
+             <div class="item">
+                <h4>Sorrentinos verdes</h4>
+                <p>Recheado com abóbora assada e queijo brie, perfumado com manteiga de ervas e sumo de toranja.</p>
+        </section>
+
+
+        <section id="sobremesas" class="section">
+           <h3>Sobremesas</h3>
+           <img src="./imagans/foto-ppal.jpg" alt="sobremesas">
+           <div class="item">
+             <h4>Creme caseiro</h4>
+             <p>Nosso pudim clássico com doce de leite e creme.</p>
+           </div>
+           <div class="item">
+            <h4>Salada de frutas</h4>
+            <p>Fondue de chocolate
+                Com frutas frescas em filetes.</p>
+          </div>
+          <div class="item">
+            <h4>Crocante de Banana e Nutella</h4>
+            <p>Degustação de Mousses
+                Mousse de manga, chocolate, moca e frutas vermelhas.</p>
+          </div>
+          <div class="item">
+            <h4>Cheesecake</h4>
+            <p>Com base crocante e calda de frutas vermelhas.</p>
+          </div>
+        </section>
+
+        <section id="bebidas" class="section">
+            <h3>Bebidas</h3>
+             <div class="item">
+              <h4>Sucos Naturais</h4>
+              <ul>
+                <li>Suco de Laranja com Cenoura e Gengibre</li>
+                <li>Suco Verde </li>
+                <li>Suco de Melancia com Limão</li>
+                <li>Melancia com gengibre</li>
+                <li>Suco de Maracujá com Manga</li>
+              </ul>
+             </div>
+             <div class="item">
+                <h4>Refrigerantes</h4>
+                <p>Variedades tradicionais e zero açúcar</p>
+             </div>
+        </section>
+             
+        <section id="vinhos" class="section">
+                <h3>Vinhos</h3>
+                <div class="item">
+                  <h4>Tintos</h4>
+                    <ul>
+                        <li>Malbec (Argentina)</li>
+                        <li>Cabernet Sauvignon</li>
+                    </ul>
+                </div>
+                <div class="item">
+                    <h4>Brancos</h4>
+                      <ul>
+                          <li>Chardonnay</li>
+                          <li>Sauvignon Blanc</li>
+                      </ul>
+                  </div>
+                  <div class="item">
+                    <h4>Rosé</h4>
+                      <ul>
+                          <li>Rosé de Provence (França)</li>
+                      </ul>
+                  </div>
+        </section>
+
+    </main>
+    
+    <footer class="rodape">
+        <img src="./imagans/logo-web.png" alt="logotipo do restaurante">
+        <ul>
+            <li>Contatos</li>
+            <li>Facebook</li>
+            <li>Twitter</li>
+            <li>Instagram</li>
+        </ul>
+        
+    </footer>
+    </div>  
+</body>
